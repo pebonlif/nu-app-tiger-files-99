@@ -1,0 +1,8 @@
+version: 1.3.0
+files:
+  - url: Setup-1.3.0.exe
+    sha512: M2f0kZO5kA2TbM+DBIwMAOTgMwKlMri5GXY0hY4Vq48s9UGmEnLfBmDwN02azx9yq4clF/qOuCr2CC0FsQDF3w==
+    size: 104602759
+path: Setup-1.3.0.exe
+sha512: M2f0kZO5kA2TbM+DBIwMAOTgMwKlMri5GXY0hY4Vq48s9UGmEnLfBmDwN02azx9yq4clF/qOuCr2CC0FsQDF3w==
+releaseDate: '2026-12-27T21:01:50.560Z'
