@@ -1,8 +1,8 @@
-version: 1.4.0
+version: 1.5.0
 files:
-  - url: Setup-1.4.0.exe
-    sha512: EhKnv5epOVbs0SLg3mQO8853jxzTwUAluSdhhaA0CbBzu3TUhk9SQdJzKGG0VFCANLIiG9W+s34LIoswQMv/pQ==
-    size: 104555734
-path: Setup-1.4.0.exe
-sha512: EhKnv5epOVbs0SLg3mQO8853jxzTwUAluSdhhaA0CbBzu3TUhk9SQdJzKGG0VFCANLIiG9W+s34LIoswQMv/pQ==
-releaseDate: '2026-12-27T21:31:22.140Z'
+  - url: Setup-1.5.0.exe
+    sha512: sSWlTCTQ8HqckwcVpo3nY8HX6jf1CMCbutBqJtWXE71K0eHa6twTmQp84x8vpvEd6PM0U/EYShyzh2wUxMg6yg==
+    size: 104559447
+path: Setup-1.5.0.exe
+sha512: sSWlTCTQ8HqckwcVpo3nY8HX6jf1CMCbutBqJtWXE71K0eHa6twTmQp84x8vpvEd6PM0U/EYShyzh2wUxMg6yg==
+releaseDate: '2026-12-28T21:43:19.871Z'
